@@ -1,87 +1,86 @@
-# Wine Quality Analysis & Modeling
+# 🍷 Wine Quality Analysis & Modeling
 
-This repository contains exploratory data analysis (EDA), clustering, and machine-learning models built on the popular UCI **Wine Quality** datasets (red & white).
+This repository contains **Exploratory Data Analysis (EDA)**, **Clustering**, and **Machine Learning models** built on the popular UCI **Wine Quality** datasets (Red & White).
 
-The goal is to understand what drives wine quality ratings and to build models that can predict these ratings based on physicochemical properties.
+📌 The goal:  
+Understand what drives wine quality ratings and build predictive models based on physicochemical properties.
 
 ---
 
-## Project Structure
+## 🧱 Project Structure
 
-```
-│   explore.py          # In-depth EDA and visualisations
-│   task1.py            # Classification models (quality classes)
-│   task2.py            # Regression models (exact quality score)
-│   task3.py            # Clustering & silhouette analysis
-│   task4.py            # Dimensionality reduction (PCA, t-SNE) & visualisation
+│ explore.py # In-depth EDA and visualisations
+│ task1.py # Classification models (Low/Medium/High)
+│ task2.py # Regression models (Exact quality score)
+│ task3.py # Clustering & silhouette analysis
+│ task4.py # Dimensionality reduction (PCA, t-SNE)
 │
 ├── winequality-red.csv
 ├── winequality-white.csv
-└── figures/            # Generated plots (ignored by .gitignore)
-```
+└── figures/ # Plots & visualizations (auto-generated)
 
-Feel free to rename / reorganise as the project evolves.
-
----
-
-## Getting Started
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
-   cd <REPO_NAME>
-   ```
-
-2. **Create a virtual environment (recommended)**
-   ```bash
-   python -m venv venv
-   # Windows
-   venv\Scripts\activate
-   # macOS / Linux
-   source venv/bin/activate
-   ```
-
-3. **Install the dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Run a script** (example)
-   ```bash
-   python explore.py
-   ```
+yaml
+Copy
+Edit
 
 ---
 
-## Requirements
+## 🚀 Getting Started
 
-The main Python libraries used are listed in `requirements.txt`. If you make changes or add new libraries, update the file with:
-
+### 1. Clone the Repository
 ```bash
+git clone https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
+cd <REPO_NAME>
+2. (Recommended) Create a Virtual Environment
+bash
+Copy
+Edit
+python -m venv venv
+# Activate:
+# Windows
+venv\Scripts\activate
+# macOS / Linux
+source venv/bin/activate
+3. Install Dependencies
+bash
+Copy
+Edit
+pip install -r requirements.txt
+4. Run a Script (Example)
+bash
+Copy
+Edit
+python task1.py  # or explore.py, task2.py, etc.
+📦 Requirements
+All Python dependencies are listed in requirements.txt.
+To update after changes:
+
+bash
+Copy
+Edit
 pip freeze > requirements.txt
-```
+📊 Dataset
+The datasets (winequality-red.csv, winequality-white.csv) are included in this repo.
+They originate from the UCI ML Repository – Wine Quality Dataset.
 
----
+📈 Results & Visualizations
+Generated plots (such as heatmaps, PCA, t-SNE, cluster visuals) are saved to the figures/ folder and referenced in the report or analysis scripts.
 
-## Data
+Here’s a sneak peek:
 
-The red and white wine datasets are included in the repository for convenience. They originate from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/wine+quality).
+✅ Correlation Heatmaps
 
----
+✅ Cluster Distributions
 
-## Results & Visualisations
+✅ Classification & Regression Reports
 
-Key plots (elbow plot, cluster visualisations, regression results, etc.) are saved to `figures/` and referenced in the report / notebook.
+✅ PCA / t-SNE Wine Mapping
 
----
+🪪 License
+This project is licensed under the MIT License.
+See the LICENSE file for details.
 
-## License
+🙌 Acknowledgements
+UCI Machine Learning Repository
 
-This project is released under the MIT License (see `LICENSE`).
-
----
-
-## Acknowledgements
-
-* UCI Machine Learning Repository — Wine Quality Data Set
-* scikit-learn, pandas, seaborn, and the open-source community 
+Libraries: scikit-learn, xgboost, pandas, matplotlib, seaborn, imbalanced-learn
