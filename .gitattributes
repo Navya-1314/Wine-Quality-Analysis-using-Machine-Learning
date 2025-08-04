@@ -1,2 +1,26 @@
-# Auto detect text files and perform LF normalization
+# ---- Default handling ---------------------------------------------------
 * text=auto
+
+# ---- Force LF endings for common text/source files ----------------------
+*.py  text eol=lf
+*.md  text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# ---- Treat Jupyter notebooks as text so diff tools can compare ----------
+*.ipynb text
+
+# ---- Binary files (no diff) --------------------------------------------
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg binary
+*.pdf binary
+*.pyd binary
+*.so  binary
+*.dll binary
+*.pkl binary 

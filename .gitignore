@@ -1,0 +1,66 @@
+# ---- Python bytecode ----------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- C extensions / compiled libs --------------------------------------
+*.so
+*.pyd
+*.dll
+*.dylib
+
+# ---- Virtual environments ---------------------------------------------
+venv/
+.venv/
+ENV/
+env/
+
+# ---- Package & build artifacts ----------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# ---- Installer logs ----------------------------------------------------
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---- Testing / coverage ------------------------------------------------
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+.coverage*
+coverage.xml
+htmlcov/
+
+# ---- Static analysis & type checking ----------------------------------
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# ---- Jupyter / IPython -------------------------------------------------
+.ipynb_checkpoints/
+
+# ---- IDE / editor directories -----------------------------------------
+.vscode/
+.idea/
+
+# ---- OS generated files ------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs --------------------------------------------------------------
+*.log
+
+# ---- Generated plots / figures ----------------------------------------
+figures/
+*.png
+*.jpg
+*_plot.png
+
+# Add additional patterns below as needed 
